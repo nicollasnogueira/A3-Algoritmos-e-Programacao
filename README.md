@@ -8,8 +8,9 @@ O programa analisa necessidades de RH e recomenda módulos com base na gravidade
 
 ## Integrantes
 
-- Henrique de Paula
 - Nicollas Nogueira Fernandes — RA: 1252625635
+-Henrique de Paula · RA 12526216401
+
 
 ## Arquivos
 
